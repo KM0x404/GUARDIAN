@@ -3,9 +3,9 @@
 const db = require("./systems/db");
 
 const static_config = {
-  token:    "MTU3NzQzNjIzMzA3ODkzOTg0OQ.GxFQO5.cpYxfDdq-ABs46JSgBgwPKpEx1eELXDMU0SwAc",
-  clientId: "1577436233078939849",
-  guildId:  "1547204528951009322",
+  token:  "YOUR TOKEN",
+  clientId: "",
+  guildId:  "",
   destekSunucusu: "https://discord.gg/Z4DSWHf7Z",
   prefix: "!",
 };
